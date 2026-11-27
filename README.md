@@ -1,4 +1,5 @@
 # DotDot
+[![Tests](https://github.com/johnmedgar/dotdot/actions/workflows/tests.yml/badge.svg)](https://github.com/johnmedgar/dotdot/actions/workflows/tests.yml)
 
 `DotDot` is a dict-like object that exposes its keys as attributes for access and assignment.
 
@@ -26,3 +27,16 @@ dot_dict["a"]["b"] = "new"
 for key, value in dot_dict.items():
     print(key, value)
 ```
+## Installation
+
+Requires `Python >= 3.11`.
+
+```bash
+# Using uv
+uv add git+https://github.com/johnmedgar/dotdot.git
+# Or pip
+pip install git+https://github.com/johnmedgar/dotdot.git
+```
+
+## License
+This project is licensed under the GNU General Public License v3.0.
