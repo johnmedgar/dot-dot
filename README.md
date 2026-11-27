@@ -1,0 +1,28 @@
+# DotDot
+
+`DotDot` is a dict-like object that exposes its keys as attributes for access and assignment.
+
+```python
+from dotdot import DotDot
+
+# Instantiate from keyword arguments
+dot_dict = DotDot(a=1, b=2)
+
+# Or, from a dict
+dot_dict = DotDot({"a":1, "b":2})
+
+# Provides attribute or dict-like access
+dot_dict.a
+dot_dict["b"]
+dot_dict.c = "three"
+dot_dict["d"] = "four"
+
+# Supports nesting
+dot_dict = DotDot({"a": {"b": "c"}})
+dot_dict.a.b
+dot_dict["a"]["b"] = "new"
+
+# And, is iterable
+for key, value in dot_dict.items():
+    print(key, value)
+```
