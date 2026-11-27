@@ -1,4 +1,4 @@
-# DotDot
+# Dot.Dot
 [![Tests](https://github.com/johnmedgar/dot-dot/actions/workflows/tests.yml/badge.svg)](https://github.com/johnmedgar/dot-dot/actions/workflows/tests.yml)
 
 `DotDot` is a dict-like object that exposes its keys as attributes for access and assignment.
