@@ -33,9 +33,9 @@ Requires `Python >= 3.11`.
 
 ```bash
 # Using uv
-uv add git+https://github.com/johnmedgar/dotdot.git
+uv add git+https://github.com/johnmedgar/dot-dot.git
 # Or pip
-pip install git+https://github.com/johnmedgar/dotdot.git
+pip install git+https://github.com/johnmedgar/dot-dot.git
 ```
 
 ## License

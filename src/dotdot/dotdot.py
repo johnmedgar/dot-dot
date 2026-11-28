@@ -65,7 +65,7 @@ class DotDot(MutableMapping[str, Any]):
         return f"{type(self).__name__}({self._data!r})"
 
     def to_dict(self) -> dict[str, Any]:
-        """Return a plain `dict` copy, converting nested `DotDot` objects too."""
+        """Return a plain `dict` copy, converting nested `DotDot` objects."""
         return {key: _unwrap(value) for key, value in self._data.items()}
 
 

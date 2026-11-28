@@ -1,6 +1,6 @@
 [project]
 name = "dotdot"
-version = "0.1.1"
+version = "0.1.2"
 description = "Class that functions like a dict with dot notation access"
 readme = "README.md"
 authors = [
@@ -15,8 +15,8 @@ classifiers = [
 ]
 
 [project.urls]
-Respository = "https://github.com/johnmedgar/dotdot"
-Issues = "https://github.com/johnmedgar/dotdot/issues"
+Respository = "https://github.com/johnmedgar/dot-dot"
+Issues = "https://github.com/johnmedgar/dot-dot/issues"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
