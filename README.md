@@ -33,10 +33,12 @@ Requires `Python >= 3.11`.
 
 ```bash
 # Using uv
-uv add git+https://github.com/johnmedgar/dot-dot.git
+uv add dot-dot
 # Or pip
-pip install git+https://github.com/johnmedgar/dot-dot.git
+pip install dot-dot
 ```
+
+The package is installed as `dot-dot` but imported as `dotdot`.
 
 ## License
 This project is licensed under the GNU General Public License v3.0.

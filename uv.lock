@@ -80,8 +80,8 @@ wheels = [
 ]
 
 [[package]]
-name = "dotdot"
-version = "0.1.2"
+name = "dot-dot"
+version = "0.1.3"
 source = { editable = "." }
 
 [package.dev-dependencies]
