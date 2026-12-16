@@ -1,9 +1,9 @@
 # Publishes the package to PyPI when a GitHub release is published.
 #
 # One-time setup on PyPI (Trusted Publishing, no API token needed):
-#   Account settings -> Publishing -> add a pending publisher with
-#   owner "johnmedgar", repository "dot-dot", workflow "publish.yml",
-#   environment "pypi".
+#   Account settings -> Publishing -> add a pending publisher for project
+#   "dot-dot-dict" with owner "johnmedgar", repository "dot-dot",
+#   workflow "publish.yml", environment "pypi".
 
 name: Publish
 

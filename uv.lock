@@ -80,7 +80,7 @@ wheels = [
 ]
 
 [[package]]
-name = "dot-dot"
+name = "dot-dot-dict"
 version = "0.1.3"
 source = { editable = "." }
 

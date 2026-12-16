@@ -33,12 +33,12 @@ Requires `Python >= 3.11`.
 
 ```bash
 # Using uv
-uv add dot-dot
+uv add dot-dot-dict
 # Or pip
-pip install dot-dot
+pip install dot-dot-dict
 ```
 
-The package is installed as `dot-dot` but imported as `dotdot`.
+The package is installed as `dot-dot-dict` but imported as `dotdot`.
 
 ## License
 This project is licensed under the GNU General Public License v3.0.
